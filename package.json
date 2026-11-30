@@ -5,7 +5,7 @@
   "scripts": {
     "build": "pnpm -r run build",
     "dev": "pnpm -r run dev",
-    "deploy:scraper-worker": "pnpm --filter scraper-worker run deploy"
+    "deploy:scraper-worker": "pnpm --filter @climb-spotter/bergfreunde-shoe-scraper run deploy"
   },
   "packageManager": "pnpm@9.5.0",
   "devDependencies": {
